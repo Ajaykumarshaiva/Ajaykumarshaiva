@@ -1,120 +1,129 @@
-
-<div align="center">
+&#x20;\<div align="center">
 
 # Hi, I'm Ajaykumar 👋
 
-### Aspiring Developer | Python | Web Development
+### Full-Stack Flutter Developer | AI-Powered App & Web Developer
 
-Building skills, exploring technology and creating projects.
+Building modern applications and websites with Flutter, backend technologies, and AI.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ajaykumarshaiva-181717?style=flat&logo=github)](https://github.com/Ajaykumarshaiva)
 
-</div>
 
----
-
-## About Me
-
-I'm an aspiring developer interested in programming, web development and modern technologies.
-
-- 🌱 Learning Python, HTML and CSS.
-- 💻 Exploring web development.
-- 🎨 Interested in UI/UX design with Figma.
-- ☁️ Exploring Firebase, Supabase, Netlify and Vercel.
-- 🚀 Focused on building practical projects.
-- 📚 Always learning and improving my technical skills.
+\</div>
 
 ---
 
-## Technical Skills
+## 🚀 About Me
 
-**Programming Languages**
+I'm a developer passionate about building modern, scalable applications and websites using Flutter and AI-powered development tools.
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,html,css" />
-</p>
-
-**Development Tools**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-</p>
-
-**Platforms & Technologies**
-
-<p>
-<img src="https://skillicons.dev/icons?i=netlify,firebase,supabase,vercel" />
-</p>
+- 📱 Building cross-platform applications with Flutter.
+- 🌐 Developing responsive websites and web applications.
+- 🤖 Exploring AI-powered development and integrations.
+- 🔥 Working with Firebase and Supabase.
+- 🎨 Interested in modern UI/UX design and Figma.
+- ⚡ Using AI tools to accelerate development and problem-solving.
+- 🚀 Focused on turning ideas into real-world products.
 
 ---
 
-## GitHub Statistics
+## 🛠️ Technical Skills
 
-<div align="center">
+**Languages & Frameworks**
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Ajaykumarshaiva&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+\<p> \<img src="[https://skillicons.dev/icons?i=dart,flutter,python,html,css](https://skillicons.dev/icons?i=dart,flutter,python,html,css)" /> \</p>
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ajaykumarshaiva&layout=compact&hide_border=true&theme=transparent&langs_count=6" />
+**Backend & Database**
 
-</div>
+\<p> \<img src="[https://skillicons.dev/icons?i=firebase,supabase,nodejs](https://skillicons.dev/icons?i=firebase,supabase,nodejs)" /> \</p>
 
----
+**AI & Development Tools**
 
-## Contribution Streak
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma](https://skillicons.dev/icons?i=git,github,vscode,figma)" />
+\</p>
 
-<div align="center">
+**Deployment & Hosting**
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Ajaykumarshaiva&theme=transparent&hide_border=true" />
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ajaykumarshaiva&bg_color=00000000&color=539bf5&line=539bf5&point=539bf5&area=true&hide_border=true" />
-
-</div>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=vercel,netlify](https://skillicons.dev/icons?i=vercel,netlify)" />
+\</p>
 
 ---
 
-## My Developer Journey
+## 🤖 AI-Powered Development
 
-| Year | Focus |
-|---|---|
-| 2026 | Programming fundamentals and beginner projects |
-| 2027 | Web development and practical applications |
-| 2028 | Backend development and open-source contributions |
-| 2029 | Advanced projects and professional growth |
-| 2030 | Continue growing as a developer |
+I'm exploring how AI can improve the way applications are designed, developed, and delivered.
 
-*This is my planned learning roadmap. I'll update it as I achieve each milestone.*
+- AI-assisted coding and debugging.
+- Integrating AI APIs into applications.
+- Building intelligent application features.
+- Exploring AI agents and automation.
+- Improving development workflows with AI tools.
 
 ---
 
-## Featured Projects
+## 📊 GitHub Statistics
 
-Projects will be showcased here as I continue building and learning.
+\<div align="center">
 
----
+\<img width="49%" src="[https://github-stats-extended.vercel.app/api?username=Ajaykumarshaiva&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-stats-extended.vercel.app/api?username=Ajaykumarshaiva\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" />
 
-## Current Goals
+\<img width="49%" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Ajaykumarshaiva&layout=compact&hide_border=true&theme=transparent&langs_count=6](https://github-stats-extended.vercel.app/api/top-langs/?username=Ajaykumarshaiva\&layout=compact\&hide_border=true\&theme=transparent\&langs_count=6)" />
 
-- [ ] Improve Python programming.
-- [ ] Build responsive websites.
-- [ ] Strengthen Git and GitHub skills.
-- [ ] Learn backend development.
-- [ ] Deploy real-world applications.
-- [ ] Contribute to open source.
+\</div>
 
 ---
 
-<div align="center">
+## 🔥 Contribution Streak
 
-### Thanks for visiting my profile!
+\<div align="center">
 
-*Learn. Build. Improve. Repeat.*
+\<img width="75%" src="[https://streak-stats.demolab.com?user=Ajaykumarshaiva&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Ajaykumarshaiva\&theme=transparent\&hide_border=true)" />
 
-</div>
+\</div>
+
+---
+
+## 📈 Contribution Activity
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Ajaykumarshaiva&bg_color=00000000&color=539bf5&line=539bf5&point=539bf5&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Ajaykumarshaiva\&bg_color=00000000\&color=539bf5\&line=539bf5\&point=539bf5\&area=true\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 💻 Featured Projects
+
+I'm continuously building applications and experimenting with new technologies.
+
+Stay tuned for projects featuring:
+
+- 📱 Flutter mobile applications.
+- 🌐 Full-stack web applications.
+- 🤖 AI-powered tools and applications.
+- ☁️ Cloud-connected applications.
+- 🔥 Firebase and Supabase integrations.
+
+---
+
+## 🎯 Current Goals
+
+- [ ] Build production-ready Flutter applications.
+- [ ] Develop full-stack websites and web applications.
+- [ ] Integrate AI APIs into real-world projects.
+- [ ] Improve backend and database architecture.
+- [ ] Build scalable applications using Firebase and Supabase.
+- [ ] Explore AI agents and automation.
+- [ ] Contribute to open-source projects.
+
+---
+
+\<div align="center">
+
+### Thanks for visiting my profile! 👋
+
+**Think. Build. Innovate. Repeat.**
+
+\</div>
