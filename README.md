@@ -1,129 +1,123 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-# Hi, I'm Ajaykumar 👋
+# AJAYKUMAR SHAIVA
 
 ### Full-Stack Flutter Developer | AI-Powered App & Web Developer
 
-Building modern applications and websites with Flutter, backend technologies, and AI.
+**Building modern applications. Connecting technology with creativity.**
 
+<br/>
 
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ajaykumarshaiva)
 
-\</div>
+</div>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-I'm a developer passionate about building modern, scalable applications and websites using Flutter and AI-powered development tools.
+I'm Ajaykumar, a developer passionate about building modern, scalable applications and web experiences using Flutter, backend technologies, and artificial intelligence.
 
-- 📱 Building cross-platform applications with Flutter.
-- 🌐 Developing responsive websites and web applications.
-- 🤖 Exploring AI-powered development and integrations.
+I enjoy transforming ideas into functional products, exploring new technologies, and using AI to make software development smarter and more efficient.
+
+- 📱 Developing cross-platform applications with Flutter.
+- 🌐 Building responsive websites and web applications.
+- 🤖 Exploring AI-powered applications and API integrations.
 - 🔥 Working with Firebase and Supabase.
-- 🎨 Interested in modern UI/UX design and Figma.
-- ⚡ Using AI tools to accelerate development and problem-solving.
-- 🚀 Focused on turning ideas into real-world products.
+- 🎨 Interested in modern UI/UX design.
+- ⚡ Exploring AI-assisted software development.
+- 🚀 Focused on creating practical, real-world projects.
 
 ---
 
-## 🛠️ Technical Skills
+## Tech Stack & Tools
 
 **Languages & Frameworks**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=dart,flutter,python,html,css](https://skillicons.dev/icons?i=dart,flutter,python,html,css)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=dart,flutter,python,html,css" alt="Languages and frameworks"/>
+</p>
 
 **Backend & Database**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=firebase,supabase,nodejs](https://skillicons.dev/icons?i=firebase,supabase,nodejs)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=firebase,supabase,nodejs" alt="Backend technologies"/>
+</p>
 
-**AI & Development Tools**
+**Development & Design Tools**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma](https://skillicons.dev/icons?i=git,github,vscode,figma)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Development tools"/>
+</p>
 
 **Deployment & Hosting**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=vercel,netlify](https://skillicons.dev/icons?i=vercel,netlify)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=vercel,netlify" alt="Hosting platforms"/>
+</p>
 
 ---
 
-## 🤖 AI-Powered Development
+## AI & Full-Stack Development
 
-I'm exploring how AI can improve the way applications are designed, developed, and delivered.
+My development interests include:
 
-- AI-assisted coding and debugging.
-- Integrating AI APIs into applications.
-- Building intelligent application features.
-- Exploring AI agents and automation.
-- Improving development workflows with AI tools.
-
----
-
-## 📊 GitHub Statistics
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-stats-extended.vercel.app/api?username=Ajaykumarshaiva&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-stats-extended.vercel.app/api?username=Ajaykumarshaiva\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" />
-
-\<img width="49%" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Ajaykumarshaiva&layout=compact&hide_border=true&theme=transparent&langs_count=6](https://github-stats-extended.vercel.app/api/top-langs/?username=Ajaykumarshaiva\&layout=compact\&hide_border=true\&theme=transparent\&langs_count=6)" />
-
-\</div>
+- Building AI-powered application features.
+- Integrating external APIs into Flutter projects.
+- Developing full-stack applications.
+- Designing database structures and backend services.
+- Using AI tools for coding, debugging, and productivity.
+- Exploring intelligent automation and AI agents.
 
 ---
 
-## 🔥 Contribution Streak
+## Featured Projects
 
-\<div align="center">
+I believe the best way to demonstrate development skills is through real projects.
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=Ajaykumarshaiva&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Ajaykumarshaiva\&theme=transparent\&hide_border=true)" />
+| Project | Description | Tech Stack |
+|---|---|---|
+| Project One | Your best Flutter application | Flutter, Dart |
+| Project Two | Your full-stack web application | Flutter, Firebase |
+| Project Three | Your AI-powered application | Flutter, AI APIs |
 
-\</div>
-
----
-
-## 📈 Contribution Activity
-
-\<div align="center">
-
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Ajaykumarshaiva&bg_color=00000000&color=539bf5&line=539bf5&point=539bf5&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Ajaykumarshaiva\&bg_color=00000000\&color=539bf5\&line=539bf5\&point=539bf5\&area=true\&hide_border=true)" />
-
-\</div>
+*Replace these placeholders with your actual projects and repository links.*
 
 ---
 
-## 💻 Featured Projects
+## GitHub Statistics
 
-I'm continuously building applications and experimenting with new technologies.
+<div align="center">
 
-Stay tuned for projects featuring:
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ajaykumarshaiva&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
 
-- 📱 Flutter mobile applications.
-- 🌐 Full-stack web applications.
-- 🤖 AI-powered tools and applications.
-- ☁️ Cloud-connected applications.
-- 🔥 Firebase and Supabase integrations.
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaykumarshaiva&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Ajaykumarshaiva&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+
+</div>
 
 ---
 
-## 🎯 Current Goals
+## Current Goals
 
 - [ ] Build production-ready Flutter applications.
-- [ ] Develop full-stack websites and web applications.
-- [ ] Integrate AI APIs into real-world projects.
+- [ ] Develop complete full-stack web applications.
+- [ ] Integrate AI into real-world projects.
 - [ ] Improve backend and database architecture.
-- [ ] Build scalable applications using Firebase and Supabase.
-- [ ] Explore AI agents and automation.
-- [ ] Contribute to open-source projects.
+- [ ] Explore advanced Flutter development.
+- [ ] Build useful open-source projects.
 
 ---
 
-\<div align="center">
+## Connect With Me
 
-### Thanks for visiting my profile! 👋
+<div align="center">
 
-**Think. Build. Innovate. Repeat.**
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ajaykumarshaiva)
 
-\</div>
+**Always learning. Always building. Always improving.**
+
+</div>
